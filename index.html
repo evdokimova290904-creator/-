@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>The Beatles — фан‑лендинг</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet"/>
+<link rel="icon" href="img/logo.png"/><link rel="stylesheet" href="styles.css"/>
+</head><body>
+<header class="header"><div class="container nav">
+  <div class="brand"><img src="img/logo.png" alt="The Beatles logo"/><span>THE BEATLES</span></div>
+  <nav class="menu">
+    <a href="#about" class="active">О группе</a>
+    <a href="#albums">Дискография</a>
+    <a href="#gallery">Галерея</a>
+    <a href="#contact">Контакты</a>
+  </nav>
+  <div class="cta"><a class="btn brand" href="#albums">Слушать</a><a class="btn accent" href="#contact">Написать</a></div>
+</div></header>
+
+<section class="hero" id="hero"><div class="container wrap">
+  <h1>The Beatles — музыка, которая изменила мир</h1>
+  <p class="lead">Этот фан‑лендинг создан в учебных целях. Здесь мы собрали эпохальные кадры, краткую историю и ссылки на альбомы.</p>
+  <div class="stats">
+    <div class="stat"><b>1960–1970</b><span class="small">период активности</span></div>
+    <div class="stat"><b>13</b><span class="small">студийных альбомов</span></div>
+    <div class="stat"><b>1 млрд+</b><span class="small">продаж записей (оценки)</span></div>
+  </div>
+</div></section>
+
+<main class="container">
+<section id="about"><h2>О группе</h2>
+  <div class="grid-2">
+    <div class="card">
+      <p class="small">Ливерпульская четвёрка — Джон Леннон, Пол Маккартни, Джордж Харрисон и Ринго Старр — задали планку популярной музыке второй половины XX века. От мерси‑бита к психоделии и арт‑попу, от камерности к студийному совершенству — The Beatles оставили гигантское наследие и культурный след.</p>
+      <ul class="small"><li>Эволюция звучания: от ранних синглов к студийным экспериментам.</li><li>Рекордные продажи и мировая «битломания».</li><li>Влияние на моду, кино и дизайн.</li></ul>
+    </div>
+    <div class="card"><div class="cover"><img src="img/bw_group.png" alt="The Beatles — black and white"/></div></div>
+  </div>
+</section>
+
+<section id="albums"><h2>Дискография (подборка)</h2>
+  <div class="grid-3">
+    <div class="card"><div class="cover"><img src="img/stage.jpg" alt="The Beatles on stage"/></div><b>Help! (1965)</b><div class="small">синглы «Help!», «Ticket to Ride»</div></div>
+    <div class="card"><div class="cover"><img src="https://upload.wikimedia.org/wikipedia/en/2/20/Beatles_sgt_pepper.jpg" alt="Sgt. Pepper"/></div><b>Sgt. Pepper's (1967)</b><div class="small">концептуальный прорыв</div></div>
+    <div class="card"><div class="cover"><img src="https://upload.wikimedia.org/wikipedia/en/4/42/Beatles_-_Abbey_Road.jpg" alt="Abbey Road"/></div><b>Abbey Road (1969)</b><div class="small">иконичная обложка</div></div>
+  </div>
+</section>
+
+<section id="gallery"><h2>Галерея</h2>
+  <div class="gallery">
+    <div class="shot"><img src="img/abbeyroad.png" alt="Abbey Road road"></div>
+    <div class="shot"><img src="img/stage.jpg" alt="Performance"></div>
+    <div class="shot"><img src="img/bw_group.png" alt="B/W group"></div>
+    <div class="shot"><img src="img/logo.png" alt="Logo"></div>
+  </div>
+</section>
+
+<section id="contact"><h2>Контакты</h2>
+  <div class="grid-2">
+    <form class="card" onsubmit="event.preventDefault(); alert('Спасибо! Сообщение отправлено (демо).');">
+      <label class="small">Ваше имя</label>
+      <input type="text" required placeholder="Имя" style="width:100%;padding:12px;border-radius:12px;border:1px solid #2a3a51;background:#121a27;color:#fff;margin:6px 0 10px"/>
+      <label class="small">Email</label>
+      <input type="email" required placeholder="you@example.com" style="width:100%;padding:12px;border-radius:12px;border:1px solid #2a3a51;background:#121a27;color:#fff;margin:6px 0 10px"/>
+      <label class="small">Сообщение</label>
+      <textarea rows="4" placeholder="Пару слов…" style="width:100%;padding:12px;border-radius:12px;border:1px solid #2a3a51;background:#121a27;color:#fff;margin:6px 0 12px"></textarea>
+      <button class="btn accent" type="submit">Отправить</button>
+    </form>
+    <div class="card"><b>Этот сайт — учебный фан‑проект</b>
+      <p class="small">Изображения используются в демонстрационных целях.</p>
+      <p class="small">Соцсети: <a href="#">VK</a> · <a href="#">YouTube</a> · <a href="#">Telegram</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="container" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+  <span>© <span id="year">2025</span> The Beatles — fan page</span><span class="small">Сделано для задания (GitHub Pages)</span>
+</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
